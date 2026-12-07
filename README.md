@@ -1,0 +1,2 @@
+# ihzam.pedia
+website qurani
